@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>thank you</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E♡%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Nunito:wght@400;600;700&family=Oooh+Baby&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="petals" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#top">for you ♡</a>
+    <nav>
+      <a href="#letter">a note</a>
+      <a href="#gallery">pictures</a>
+      <a href="#thanks">thank yous</a>
+      <a href="#close">open me</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="kicker">a little page, just for you</p>
+      <h1>thank you</h1>
+      <p class="lede">for the way you love me,<br />quietly and all at once.</p>
+      <a class="pill" href="#gallery">our pictures</a>
+    </section>
+
+    <section class="letter-wrap" id="letter">
+      <article class="stationery">
+        <div class="seal" aria-hidden="true">♡</div>
+        <p class="script-label">a note i kept meaning to say out loud</p>
+        <div class="letter-body">
+          <p>Thank you for staying with me babi after all this months, you have been the most perfect girl nga ako na uyab thanks sa sacrifices nga imo gibuhat sa akoa iloveyouusomuch appreciatted nako tanan nimo gi buhat para imo ni siya gift for me kay buutan kayka na gf labyooo lablab</p>
+          <p>So this is me, saying it properly.</p>
+          <p>Thank you for choosing me.<br />Thank you for staying soft in a loud world.<br />Thank you for being exactly you.</p>
+        </div>
+        <p class="signoff">always, with love</p>
+      </article>
+    </section>
+
+    <section class="gallery-wrap" id="gallery">
+      <div class="section-head">
+        <p class="script-label">little pieces of us</p>
+        <h2>our pictures</h2>
+        <p class="hint">Tap an empty frame to add a photo of her, or of the two of you. Tap a caption to rename it. Everything stays saved in this browser.</p>
+      </div>
+      <div class="gallery" id="gallery-grid"></div>
+    </section>
+
+    <section class="thanks" id="thanks">
+      <div class="section-head">
+        <p class="script-label">a small list, nowhere near finished</p>
+        <h2>things i thank you for</h2>
+      </div>
+      <ul class="cards">
+        <li>
+          <span class="mark">01</span>
+          <h3>your laugh</h3>
+          <p>It rearranges the whole room. I would collect it if I could.</p>
+        </li>
+        <li>
+          <span class="mark">02</span>
+          <h3>your kindness</h3>
+          <p>The kind that does not ask to be noticed, and still changes the day.</p>
+        </li>
+        <li>
+          <span class="mark">03</span>
+          <h3>the quiet</h3>
+          <p>How safe it feels to do nothing at all, as long as it is with you.</p>
+        </li>
+        <li>
+          <span class="mark">04</span>
+          <h3>your courage</h3>
+          <p>The way you keep showing up, even when the day is heavy.</p>
+        </li>
+        <li>
+          <span class="mark">05</span>
+          <h3>the little things</h3>
+          <p>Texts, glances, a hand finding mine without either of us looking.</p>
+        </li>
+        <li>
+          <span class="mark">06</span>
+          <h3>you</h3>
+          <p>Not a list. Just you, which is already the whole reason.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="close" id="close">
+      <p class="script-label">if i only get one true thing</p>
+      <button class="envelope" id="envelope" type="button" aria-expanded="false">
+        <span class="flap"></span>
+        <span class="slip">
+          <span class="slip-word">i love you</span>
+        </span>
+        <span class="pocket"></span>
+        <span class="heart-seal">♡</span>
+        <span class="open-hint">open me</span>
+      </button>
+      <p class="after" id="after" hidden>and i am so lucky it is you.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>made with a full heart</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-back" type="button" data-close aria-label="Close photo"></button>
+    <figure>
+      <img id="lightbox-img" alt="" />
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+  </div>
+
+  <input id="file-input" type="file" accept="image/*" hidden />
+  <script src="script.js"></script>
+</body>
+</html>
